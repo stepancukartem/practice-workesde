@@ -1,0 +1,33 @@
+﻿<Window x:Class="TcpClientApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Пошук області" Height="300" Width="400">
+
+    <Grid Margin="10">
+        <StackPanel>
+
+            <TextBlock Text="Введіть код або область:"
+                       FontSize="16"
+                       Margin="5"/>
+
+            <TextBox x:Name="inputTextBox"
+                     Height="30"
+                     Margin="5"/>
+
+            <Button Content="Знайти"
+                    Height="35"
+                    Margin="5"
+                    Click="Search_Click"/>
+
+            <TextBlock Text="Результат:"
+                       FontSize="16"
+                       Margin="5"/>
+
+            <TextBox x:Name="resultTextBox"
+                     Height="30"
+                     Margin="5"
+                     IsReadOnly="True"/>
+
+        </StackPanel>
+    </Grid>
+</Window>
